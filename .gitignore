@@ -6,3 +6,12 @@ site-tri-hent.zip
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Documents internes / travaux hors site public (ne pas déployer sur Hostinger)
+CAHIER-DES-CHARGES-scanner-etat-des-lieux.md
+Publications/
+Questionnaire/
+_favicon-preview.html
+annonce.php
+etude-rentabilite/
+supports-print/
