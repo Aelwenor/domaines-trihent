@@ -14,4 +14,7 @@ Questionnaire/
 _favicon-preview.html
 annonce.php
 etude-rentabilite/
-supports-print/
+
+# Visuels print numérotés + plaquette PDF (exports lourds, pas destinés au site)
+supports-print/[0-9]*.png
+supports-print/Plaquette-Les-Domaines-de-Tri-Hent.pdf
